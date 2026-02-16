@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset = "UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+  <title>picture</title>
+
+  <link rel='stylesheet' href="picture_style.css">
+</head>
+
+<body>
+	<div class="game-container">
+		<div id="game-board-container"class="game-board-container">
+			<div id="game-board"class="game-board">
+				<div class="clear-div"></div>
+				<div id="picture-col"class="number-col"></div>
+				<div id="picture-row"class="number-row"></div>
+				<div id="picture-board"class="picture"></div>
+			</div>
+		</div>
+		<div id="btns-start" class="button-start-container">
+			<div class="button-container">
+				<button id="btn-create-pic">create pic</button>
+				<button id="btn-game">game</button>
+			</div>
+		</div>
+		<div id="btns-size"class="size-container">
+			<div>выбрать размер картинки</div>
+			<div class="button-container">
+				<button class="btn-size"data-name="btn"data-size="10">10 x 10</button>
+				<button class="btn-size"data-name="btn"data-size="20">20 x 20</button>
+				<button class="btn-size"data-name="btn"data-size="30">30 x 30</button>
+			</div>
+		</div>
+		<div id="btns-draw"class="button-container">
+			<button id="btn-clear-mark"class="btn-game">🎞</button>
+			<button id="btn-has-pic"class="btn-game">🖉</button>
+			<button id="btn-not-pic"class="btn-game">✖</button>
+		</div>
+		<div id="btns-create"class="button-container">
+			<button id="btn-back">create new pic</button>
+			<button id="btn-ready">ready</button>
+			<button id="btn-create-file">save in file</button>
+		</div>
+		<div id="div-choice-game">
+			<div class="choice-game">
+				<select id="myselect" name="select">
+					<option id="list" value="">выбрать размер картинки</option> 
+					<option value="10">Small</option>
+					<option value="20">Medium</option>
+					<option value="30">Large</option>
+				</select>
+			</div>
+		</div>
+		<div id="div-choice-pic" class="choice-pic">
+			<div>выбрать картинку</div>
+		</div>
+		<div id="btns-game" class="button-container">
+			<button id="btn-clear-game">clear all</button>
+			<button id="btn-finish-game">finish game</button>
+		</div>
+		<div class="button-go-start-container">
+			<button id="btn-go-start">go start page</button>
+		</div>
+
+	</div>
+
+	<script src="picture_App_сlass.js"></script>
+	<script src="picture_Game_сlass.js"></script>
+	<script src="picture_DrawPicture_сlass.js"></script>
+	<script src="picture_RendererPic_сlass.js"></script>
+	<script src="picture_Picture_сlass.js"></script>
+	<script src="picture.js"></script>
+
+</body>
+</html>
